@@ -31,7 +31,7 @@ Clean, modular full-stack web starter with an Express API, a lightweight fronten
 
 ## Requirements
 
-- Node.js 20 or later
+- Node.js 24 or later
 - npm
 
 ## Run the backend and frontend
