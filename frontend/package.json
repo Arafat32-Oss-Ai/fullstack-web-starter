@@ -1,0 +1,8 @@
+{
+  "name": "fullstack-web-starter-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node --check src/main.js"
+  }
+}
